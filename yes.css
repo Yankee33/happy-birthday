@@ -1,0 +1,97 @@
+.page{
+    margin: 0;
+    font-family: Great Vibes, sans-serif;
+    background-image: url(./images/bg.JPG);
+}
+
+.yes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.yes__text--one{
+    font-size: 55px;
+    margin: 0;
+    font-weight: bold;
+    color: darkred;
+}
+
+.yes__text--two{
+    font-size: 34px;
+    color: darkred;
+}
+
+/*links styles*/
+
+.yes__link {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(1, 1fr); 
+    column-gap: 10px; 
+    height: 100%;
+    width: 100%; 
+}
+
+.yes__items {
+    padding-top: 20px;
+    margin: 0; 
+    display: block; 
+    height: auto; 
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.link__image {
+    width: 100%;
+    max-width: 250px; 
+    height: auto; 
+}
+
+@media (min-width: 370px) {
+    .yes__link {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+.return{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.hr {
+    border: none;
+    border-top: 5px dashed darkred;
+    width: 100%;
+    margin: 20px auto; /* Центрування лінії */
+}
+
+.yes__return{
+    font-weight: 600;
+    width: 180px;
+    font-size: 24px;
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    background-color: #DEDED1;
+    border-radius: 20px;
+    border: 4px solid darkred;
+    padding: 10px;
+    margin: 10px;
+}
+
+.yes__return:hover{
+    transform: scale(1.1);
+    transition: transform .3s ease;
+    box-shadow: 4px 4px 30px #ad0d1566;
+}
